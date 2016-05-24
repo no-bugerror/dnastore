@@ -1,0 +1,476 @@
+%!PS-Adobe-3.0
+%%Creator: graphviz version 2.38.0 (20140413.2041)
+%%Title: G
+%%Pages: (atend)
+%%BoundingBox: (atend)
+%%EndComments
+save
+%%BeginProlog
+/DotDict 200 dict def
+DotDict begin
+
+/setupLatin1 {
+mark
+/EncodingVector 256 array def
+ EncodingVector 0
+
+ISOLatin1Encoding 0 255 getinterval putinterval
+EncodingVector 45 /hyphen put
+
+% Set up ISO Latin 1 character encoding
+/starnetISO {
+        dup dup findfont dup length dict begin
+        { 1 index /FID ne { def }{ pop pop } ifelse
+        } forall
+        /Encoding EncodingVector def
+        currentdict end definefont
+} def
+/Times-Roman starnetISO def
+/Times-Italic starnetISO def
+/Times-Bold starnetISO def
+/Times-BoldItalic starnetISO def
+/Helvetica starnetISO def
+/Helvetica-Oblique starnetISO def
+/Helvetica-Bold starnetISO def
+/Helvetica-BoldOblique starnetISO def
+/Courier starnetISO def
+/Courier-Oblique starnetISO def
+/Courier-Bold starnetISO def
+/Courier-BoldOblique starnetISO def
+cleartomark
+} bind def
+
+%%BeginResource: procset graphviz 0 0
+/coord-font-family /Times-Roman def
+/default-font-family /Times-Roman def
+/coordfont coord-font-family findfont 8 scalefont def
+
+/InvScaleFactor 1.0 def
+/set_scale {
+       dup 1 exch div /InvScaleFactor exch def
+       scale
+} bind def
+
+% styles
+/solid { [] 0 setdash } bind def
+/dashed { [9 InvScaleFactor mul dup ] 0 setdash } bind def
+/dotted { [1 InvScaleFactor mul 6 InvScaleFactor mul] 0 setdash } bind def
+/invis {/fill {newpath} def /stroke {newpath} def /show {pop newpath} def} bind def
+/bold { 2 setlinewidth } bind def
+/filled { } bind def
+/unfilled { } bind def
+/rounded { } bind def
+/diagonals { } bind def
+/tapered { } bind def
+
+% hooks for setting color 
+/nodecolor { sethsbcolor } bind def
+/edgecolor { sethsbcolor } bind def
+/graphcolor { sethsbcolor } bind def
+/nopcolor {pop pop pop} bind def
+
+/beginpage {	% i j npages
+	/npages exch def
+	/j exch def
+	/i exch def
+	/str 10 string def
+	npages 1 gt {
+		gsave
+			coordfont setfont
+			0 0 moveto
+			(\() show i str cvs show (,) show j str cvs show (\)) show
+		grestore
+	} if
+} bind def
+
+/set_font {
+	findfont exch
+	scalefont setfont
+} def
+
+% draw text fitted to its expected width
+/alignedtext {			% width text
+	/text exch def
+	/width exch def
+	gsave
+		width 0 gt {
+			[] 0 setdash
+			text stringwidth pop width exch sub text length div 0 text ashow
+		} if
+	grestore
+} def
+
+/boxprim {				% xcorner ycorner xsize ysize
+		4 2 roll
+		moveto
+		2 copy
+		exch 0 rlineto
+		0 exch rlineto
+		pop neg 0 rlineto
+		closepath
+} bind def
+
+/ellipse_path {
+	/ry exch def
+	/rx exch def
+	/y exch def
+	/x exch def
+	matrix currentmatrix
+	newpath
+	x y translate
+	rx ry scale
+	0 0 1 0 360 arc
+	setmatrix
+} bind def
+
+/endpage { showpage } bind def
+/showpage { } def
+
+/layercolorseq
+	[	% layer color sequence - darkest to lightest
+		[0 0 0]
+		[.2 .8 .8]
+		[.4 .8 .8]
+		[.6 .8 .8]
+		[.8 .8 .8]
+	]
+def
+
+/layerlen layercolorseq length def
+
+/setlayer {/maxlayer exch def /curlayer exch def
+	layercolorseq curlayer 1 sub layerlen mod get
+	aload pop sethsbcolor
+	/nodecolor {nopcolor} def
+	/edgecolor {nopcolor} def
+	/graphcolor {nopcolor} def
+} bind def
+
+/onlayer { curlayer ne {invis} if } def
+
+/onlayers {
+	/myupper exch def
+	/mylower exch def
+	curlayer mylower lt
+	curlayer myupper gt
+	or
+	{invis} if
+} def
+
+/curlayer 0 def
+
+%%EndResource
+%%EndProlog
+%%BeginSetup
+14 default-font-family set_font
+1 setmiterlimit
+% /arrowlength 10 def
+% /arrowwidth 5 def
+
+% make sure pdfmark is harmless for PS-interpreters other than Distiller
+/pdfmark where {pop} {userdict /pdfmark /cleartomark load put} ifelse
+% make '<<' and '>>' safe on PS Level 1 devices
+/languagelevel where {pop languagelevel}{1} ifelse
+2 lt {
+    userdict (<<) cvn ([) cvn load put
+    userdict (>>) cvn ([) cvn load put
+} if
+
+%%EndSetup
+setupLatin1
+%%Page: 1 1
+%%PageBoundingBox: 36 36 1046 162
+%%PageOrientation: Portrait
+0 0 1 beginpage
+gsave
+36 36 1010 126 boxprim clip newpath
+1 1 set_scale 0 rotate 40 40 translate
+% a
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 95.46 41 moveto
+-.15 41 lineto
+-.15 5 lineto
+95.46 5 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+8 18.8 moveto 79.3 (Initial state #a) alignedtext
+grestore
+% b
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 275.15 64 moveto
+131.35 64 lineto
+131.35 28 lineto
+275.15 28 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+139.3 41.8 moveto 127.9 (Load future context #b) alignedtext
+grestore
+% a->b
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 95.57 30.03 moveto
+103.78 31.25 112.52 32.56 121.34 33.88 curveto
+stroke
+0 0 0 edgecolor
+newpath 120.89 37.36 moveto
+131.3 35.38 lineto
+121.93 30.43 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 120.89 37.36 moveto
+131.3 35.38 lineto
+121.93 30.43 lineto
+closepath stroke
+grestore
+% f
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 1002.27 64 moveto
+913.08 64 lineto
+913.08 28 lineto
+1002.27 28 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+921.13 41.8 moveto 73.1 (Final state #f) alignedtext
+grestore
+% a->f
+gsave
+1 setlinewidth
+dashed
+0 0 0 edgecolor
+newpath 95.52 17.64 moveto
+159.05 10.84 276.1 0 376.32 0 curveto
+376.32 0 376.32 0 583.5 0 curveto
+697.83 0 830.38 21.53 902.72 35.13 curveto
+stroke
+0 0 0 edgecolor
+newpath 902.46 38.65 moveto
+912.94 37.08 lineto
+903.77 31.77 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 902.46 38.65 moveto
+912.94 37.08 lineto
+903.77 31.77 lineto
+closepath stroke
+grestore
+% c
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 443.56 110 moveto
+311.08 110 lineto
+311.08 74 lineto
+443.56 74 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+319.2 87.8 moveto 116.24 (Load past context #c) alignedtext
+grestore
+% b->c
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 271.77 64.05 moveto
+281.44 66.63 291.44 69.31 301.25 71.93 curveto
+stroke
+0 0 0 edgecolor
+newpath 300.41 75.33 moveto
+310.98 74.53 lineto
+302.22 68.57 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 300.41 75.33 moveto
+310.98 74.53 lineto
+302.22 68.57 lineto
+closepath stroke
+grestore
+% g
+gsave
+1 setlinewidth
+dashed
+0 0 0 nodecolor
+newpath 644.59 64 moveto
+520.41 64 lineto
+520.41 28 lineto
+644.59 28 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+528.46 41.8 moveto 108.09 (Short sequences #g) alignedtext
+grestore
+% b->g
+gsave
+1 setlinewidth
+dashed
+0 0 0 edgecolor
+newpath 275.21 46 moveto
+342.41 46 442.78 46 510.12 46 curveto
+stroke
+0 0 0 edgecolor
+newpath 510.22 49.5 moveto
+520.22 46 lineto
+510.22 42.5 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 510.22 49.5 moveto
+520.22 46 lineto
+510.22 42.5 lineto
+closepath stroke
+grestore
+% d
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 685.62 118 moveto
+479.38 118 lineto
+479.38 82 lineto
+685.62 82 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+487.44 95.8 moveto 190.12 (Maintain past & future context #d) alignedtext
+grestore
+% c->d
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 443.45 94.56 moveto
+451.8 94.89 460.53 95.24 469.36 95.58 curveto
+stroke
+0 0 0 edgecolor
+newpath 469.24 99.08 moveto
+479.37 95.98 lineto
+469.51 92.09 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 469.24 99.08 moveto
+479.37 95.98 lineto
+469.51 92.09 lineto
+closepath stroke
+grestore
+% c->g
+gsave
+1 setlinewidth
+dashed
+0 0 0 edgecolor
+newpath 443.45 77.26 moveto
+464.79 72.42 488.6 67.03 510.36 62.11 curveto
+stroke
+0 0 0 edgecolor
+newpath 511.22 65.5 moveto
+520.2 59.88 lineto
+509.67 58.67 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 511.22 65.5 moveto
+520.2 59.88 lineto
+509.67 58.67 lineto
+closepath stroke
+grestore
+% e
+gsave
+1 setlinewidth
+0 0 0 nodecolor
+newpath 876.91 114 moveto
+721.78 114 lineto
+721.78 78 lineto
+876.91 78 lineto
+closepath stroke
+0 0 0 nodecolor
+14 /Times-Roman set_font
+729.56 91.8 moveto 139.56 (Unload future context #e) alignedtext
+grestore
+% d->e
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 685.58 98.1 moveto
+694.2 97.94 702.86 97.78 711.35 97.62 curveto
+stroke
+0 0 0 edgecolor
+newpath 711.67 101.11 moveto
+721.61 97.43 lineto
+711.54 94.12 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 711.67 101.11 moveto
+721.61 97.43 lineto
+711.54 94.12 lineto
+closepath stroke
+grestore
+% e->f
+gsave
+1 setlinewidth
+0 0 0 edgecolor
+newpath 856.78 77.95 moveto
+871.99 73.08 888.39 67.84 903.42 63.03 curveto
+stroke
+0 0 0 edgecolor
+newpath 904.62 66.32 moveto
+913.08 59.94 lineto
+902.48 59.66 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 904.62 66.32 moveto
+913.08 59.94 lineto
+902.48 59.66 lineto
+closepath stroke
+grestore
+% g->f
+gsave
+1 setlinewidth
+dashed
+0 0 0 edgecolor
+newpath 644.71 46 moveto
+716.49 46 834.37 46 902.82 46 curveto
+stroke
+0 0 0 edgecolor
+newpath 902.96 49.5 moveto
+912.96 46 lineto
+902.96 42.5 lineto
+closepath fill
+1 setlinewidth
+solid
+0 0 0 edgecolor
+newpath 902.96 49.5 moveto
+912.96 46 lineto
+902.96 42.5 lineto
+closepath stroke
+grestore
+endpage
+showpage
+grestore
+%%PageTrailer
+%%EndPage: 1
+%%Trailer
+%%Pages: 1
+%%BoundingBox: 36 36 1046 162
+end
+restore
+%%EOF
