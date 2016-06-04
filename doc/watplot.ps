@@ -1,0 +1,1782 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%DocumentNeededResources: font Helvetica
+%%+ font Helvetica-Bold
+%%+ font Helvetica-Oblique
+%%+ font Helvetica-BoldOblique
+%%+ font Symbol
+%%Title: R Graphics Output
+%%Creator: R Software
+%%Pages: (atend)
+%%BoundingBox: 0 0 504 504
+%%EndComments
+%%BeginProlog
+/bp  { gs sRGB gs } def
+% begin .ps.prolog
+/gs  { gsave } bind def
+/gr  { grestore } bind def
+/ep  { showpage gr gr } bind def
+/m   { moveto } bind def
+/l  { rlineto } bind def
+/np  { newpath } bind def
+/cp  { closepath } bind def
+/f   { fill } bind def
+/o   { stroke } bind def
+/c   { newpath 0 360 arc } bind def
+/r   { 4 2 roll moveto 1 copy 3 -1 roll exch 0 exch rlineto 0 rlineto -1 mul 0 exch rlineto closepath } bind def
+/p1  { stroke } bind def
+/p2  { gsave bg fill grestore newpath } bind def
+/p3  { gsave bg fill grestore stroke } bind def
+/p6  { gsave bg eofill grestore newpath } bind def
+/p7  { gsave bg eofill grestore stroke } bind def
+/t   { 5 -2 roll moveto gsave rotate
+       1 index stringwidth pop
+       mul neg 0 rmoveto show grestore } bind def
+/ta  { 4 -2 roll moveto gsave rotate show } bind def
+/tb  { 2 -1 roll 0 rmoveto show } bind def
+/cl  { grestore gsave newpath 3 index 3 index moveto 1 index
+       4 -1 roll lineto  exch 1 index lineto lineto
+       closepath clip newpath } bind def
+/rgb { setrgbcolor } bind def
+/s   { scalefont setfont } bind def
+% end   .ps.prolog
+/sRGB { [ /CIEBasedABC
+          << /DecodeLMN
+               [ { dup 0.03928 le
+                        {12.92321 div}
+                        {0.055 add 1.055 div 2.4 exp }
+                     ifelse
+                 } bind dup dup
+               ]
+             /MatrixLMN [0.412457 0.212673 0.019334
+                         0.357576 0.715152 0.119192
+                         0.180437 0.072175 0.950301]
+             /WhitePoint [0.9505 1.0 1.0890]
+           >>
+         ] setcolorspace } bind def
+/srgb { setcolor } bind def
+%%IncludeResource: font Helvetica
+/Helvetica findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding ISOLatin1Encoding def
+  currentdict
+  end
+/Font1 exch definefont pop
+%%IncludeResource: font Helvetica-Bold
+/Helvetica-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding ISOLatin1Encoding def
+  currentdict
+  end
+/Font2 exch definefont pop
+%%IncludeResource: font Helvetica-Oblique
+/Helvetica-Oblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding ISOLatin1Encoding def
+  currentdict
+  end
+/Font3 exch definefont pop
+%%IncludeResource: font Helvetica-BoldOblique
+/Helvetica-BoldOblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding ISOLatin1Encoding def
+  currentdict
+  end
+/Font4 exch definefont pop
+%%IncludeResource: font Symbol
+/Symbol findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  currentdict
+  end
+/Font5 exch definefont pop
+%%EndProlog
+%%Page: 1 1
+bp
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 1 1 1 srgb } def
+1 1 1 srgb
+1.07 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+0.00 0.00 504.00 504.00 r p3
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+42.40 31.35 498.52 482.61 cl
+/bg { 0.9216 0.9216 0.9216 srgb } def
+42.40 31.35 456.12 451.26 r p2
+1 1 1 srgb
+0.53 setlinewidth
+[] 0 setdash
+0 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+42.40 103.14 m
+456.12 0 l
+o
+np
+42.40 205.70 m
+456.12 0 l
+o
+np
+42.40 308.26 m
+456.12 0 l
+o
+np
+42.40 410.82 m
+456.12 0 l
+o
+np
+145.70 31.35 m
+0 451.26 l
+o
+np
+292.56 31.35 m
+0 451.26 l
+o
+np
+439.43 31.35 m
+0 451.26 l
+o
+1.07 setlinewidth
+[] 0 setdash
+np
+42.40 51.86 m
+456.12 0 l
+o
+np
+42.40 154.42 m
+456.12 0 l
+o
+np
+42.40 256.98 m
+456.12 0 l
+o
+np
+42.40 359.54 m
+456.12 0 l
+o
+np
+42.40 462.10 m
+456.12 0 l
+o
+np
+72.27 31.35 m
+0 451.26 l
+o
+np
+219.13 31.35 m
+0 451.26 l
+o
+np
+366.00 31.35 m
+0 451.26 l
+o
+0.9725 0.4627 0.4275 srgb
+1.00 setmiterlimit
+np
+63.13 51.86 m
+18.28 0 l
+o
+np
+72.27 51.86 m
+0 0 l
+o
+np
+63.13 51.86 m
+18.28 0 l
+o
+np
+84.59 51.86 m
+18.28 0 l
+o
+np
+93.73 51.86 m
+0 0 l
+o
+np
+84.59 51.86 m
+18.28 0 l
+o
+np
+107.34 51.86 m
+18.28 0 l
+o
+np
+116.48 51.86 m
+0 0 l
+o
+np
+107.34 51.86 m
+18.28 0 l
+o
+np
+128.80 51.86 m
+18.28 0 l
+o
+np
+137.94 51.86 m
+0 0 l
+o
+np
+128.80 51.86 m
+18.28 0 l
+o
+np
+151.55 51.86 m
+18.28 0 l
+o
+np
+160.69 51.86 m
+0 0 l
+o
+np
+151.55 51.86 m
+18.28 0 l
+o
+np
+174.14 51.86 m
+18.28 0 l
+o
+np
+183.28 51.86 m
+0 0 l
+o
+np
+174.14 51.86 m
+18.28 0 l
+o
+np
+195.76 51.86 m
+18.28 0 l
+o
+np
+204.90 51.86 m
+0 0 l
+o
+np
+195.76 51.86 m
+18.28 0 l
+o
+np
+216.07 55.01 m
+18.28 0 l
+o
+np
+225.21 55.01 m
+0 -3.15 l
+o
+np
+216.07 51.86 m
+18.28 0 l
+o
+np
+239.97 67.18 m
+18.28 0 l
+o
+np
+249.11 67.18 m
+0 -5.56 l
+o
+np
+239.97 61.62 m
+18.28 0 l
+o
+np
+263.12 132.83 m
+18.28 0 l
+o
+np
+272.26 132.83 m
+0 -42.36 l
+o
+np
+263.12 90.47 m
+18.28 0 l
+o
+np
+284.18 145.60 m
+18.28 0 l
+o
+np
+293.32 145.60 m
+0 -1.35 l
+o
+np
+284.18 144.25 m
+18.28 0 l
+o
+np
+305.93 170.44 m
+18.28 0 l
+o
+np
+315.07 170.44 m
+0 -3.95 l
+o
+np
+305.93 166.49 m
+18.28 0 l
+o
+np
+328.39 186.07 m
+18.28 0 l
+o
+np
+337.53 186.07 m
+0 -1.05 l
+o
+np
+328.39 185.02 m
+18.28 0 l
+o
+np
+350.14 257.03 m
+18.28 0 l
+o
+np
+359.28 257.03 m
+0 -0.05 l
+o
+np
+350.14 256.98 m
+18.28 0 l
+o
+np
+372.60 359.54 m
+18.28 0 l
+o
+np
+381.74 359.54 m
+0 0 l
+o
+np
+372.60 359.54 m
+18.28 0 l
+o
+np
+394.35 462.10 m
+18.28 0 l
+o
+np
+403.49 462.10 m
+0 0 l
+o
+np
+394.35 462.10 m
+18.28 0 l
+o
+np
+417.80 462.10 m
+18.28 0 l
+o
+np
+426.94 462.10 m
+0 0 l
+o
+np
+417.80 462.10 m
+18.28 0 l
+o
+np
+438.55 462.10 m
+18.29 0 l
+o
+np
+447.70 462.10 m
+0 0 l
+o
+np
+438.55 462.10 m
+18.29 0 l
+o
+np
+459.51 462.10 m
+18.28 0 l
+o
+np
+468.65 462.10 m
+0 0 l
+o
+np
+459.51 462.10 m
+18.28 0 l
+o
+0.4863 0.6824 0 srgb
+np
+63.13 51.86 m
+18.28 0 l
+o
+np
+72.27 51.86 m
+0 0 l
+o
+np
+63.13 51.86 m
+18.28 0 l
+o
+np
+84.59 51.86 m
+18.28 0 l
+o
+np
+93.73 51.86 m
+0 0 l
+o
+np
+84.59 51.86 m
+18.28 0 l
+o
+np
+107.34 51.86 m
+18.28 0 l
+o
+np
+116.48 51.86 m
+0 0 l
+o
+np
+107.34 51.86 m
+18.28 0 l
+o
+np
+128.80 51.86 m
+18.28 0 l
+o
+np
+137.94 51.86 m
+0 0 l
+o
+np
+128.80 51.86 m
+18.28 0 l
+o
+np
+151.55 51.86 m
+18.28 0 l
+o
+np
+160.69 51.86 m
+0 0 l
+o
+np
+151.55 51.86 m
+18.28 0 l
+o
+np
+174.14 51.86 m
+18.28 0 l
+o
+np
+183.28 51.86 m
+0 0 l
+o
+np
+174.14 51.86 m
+18.28 0 l
+o
+np
+195.76 51.86 m
+18.28 0 l
+o
+np
+204.90 51.86 m
+0 0 l
+o
+np
+195.76 51.86 m
+18.28 0 l
+o
+np
+216.07 51.86 m
+18.28 0 l
+o
+np
+225.21 51.86 m
+0 0 l
+o
+np
+216.07 51.86 m
+18.28 0 l
+o
+np
+239.97 64.43 m
+18.28 0 l
+o
+np
+249.11 64.43 m
+0 -3.36 l
+o
+np
+239.97 61.07 m
+18.28 0 l
+o
+np
+263.12 91.27 m
+18.28 0 l
+o
+np
+272.26 91.27 m
+0 -5.71 l
+o
+np
+263.12 85.56 m
+18.28 0 l
+o
+np
+284.18 144.40 m
+18.28 0 l
+o
+np
+293.32 144.40 m
+0 -2.95 l
+o
+np
+284.18 141.45 m
+18.28 0 l
+o
+np
+305.93 165.89 m
+18.28 0 l
+o
+np
+315.07 165.89 m
+0 -6.71 l
+o
+np
+305.93 159.18 m
+18.28 0 l
+o
+np
+328.39 185.82 m
+18.28 0 l
+o
+np
+337.53 185.82 m
+0 -0.70 l
+o
+np
+328.39 185.12 m
+18.28 0 l
+o
+np
+350.14 257.03 m
+18.28 0 l
+o
+np
+359.28 257.03 m
+0 -0.05 l
+o
+np
+350.14 256.98 m
+18.28 0 l
+o
+np
+372.60 359.54 m
+18.28 0 l
+o
+np
+381.74 359.54 m
+0 -51.28 l
+o
+np
+372.60 308.26 m
+18.28 0 l
+o
+np
+394.35 462.10 m
+18.28 0 l
+o
+np
+403.49 462.10 m
+0 0 l
+o
+np
+394.35 462.10 m
+18.28 0 l
+o
+np
+417.80 462.10 m
+18.28 0 l
+o
+np
+426.94 462.10 m
+0 0 l
+o
+np
+417.80 462.10 m
+18.28 0 l
+o
+np
+438.55 462.10 m
+18.29 0 l
+o
+np
+447.70 462.10 m
+0 0 l
+o
+np
+438.55 462.10 m
+18.29 0 l
+o
+np
+459.51 462.10 m
+18.28 0 l
+o
+np
+468.65 462.10 m
+0 0 l
+o
+np
+459.51 462.10 m
+18.28 0 l
+o
+0 0.7490 0.7686 srgb
+np
+63.13 51.86 m
+18.28 0 l
+o
+np
+72.27 51.86 m
+0 0 l
+o
+np
+63.13 51.86 m
+18.28 0 l
+o
+np
+84.59 51.86 m
+18.28 0 l
+o
+np
+93.73 51.86 m
+0 0 l
+o
+np
+84.59 51.86 m
+18.28 0 l
+o
+np
+107.34 51.86 m
+18.28 0 l
+o
+np
+116.48 51.86 m
+0 0 l
+o
+np
+107.34 51.86 m
+18.28 0 l
+o
+np
+128.80 51.86 m
+18.28 0 l
+o
+np
+137.94 51.86 m
+0 0 l
+o
+np
+128.80 51.86 m
+18.28 0 l
+o
+np
+151.55 51.86 m
+18.28 0 l
+o
+np
+160.69 51.86 m
+0 0 l
+o
+np
+151.55 51.86 m
+18.28 0 l
+o
+np
+174.14 51.86 m
+18.28 0 l
+o
+np
+183.28 51.86 m
+0 0 l
+o
+np
+174.14 51.86 m
+18.28 0 l
+o
+np
+195.76 51.86 m
+18.28 0 l
+o
+np
+204.90 51.86 m
+0 0 l
+o
+np
+195.76 51.86 m
+18.28 0 l
+o
+np
+216.07 51.86 m
+18.28 0 l
+o
+np
+225.21 51.86 m
+0 0 l
+o
+np
+216.07 51.86 m
+18.28 0 l
+o
+np
+239.97 51.86 m
+18.28 0 l
+o
+np
+249.11 51.86 m
+0 0 l
+o
+np
+239.97 51.86 m
+18.28 0 l
+o
+np
+263.12 51.86 m
+18.28 0 l
+o
+np
+272.26 51.86 m
+0 0 l
+o
+np
+263.12 51.86 m
+18.28 0 l
+o
+np
+284.18 75.40 m
+18.28 0 l
+o
+np
+293.32 75.40 m
+0 -3.16 l
+o
+np
+284.18 72.24 m
+18.28 0 l
+o
+np
+305.93 96.78 m
+18.28 0 l
+o
+np
+315.07 96.78 m
+0 -2.96 l
+o
+np
+305.93 93.82 m
+18.28 0 l
+o
+np
+328.39 151.76 m
+18.28 0 l
+o
+np
+337.53 151.76 m
+0 -1.15 l
+o
+np
+328.39 150.61 m
+18.28 0 l
+o
+np
+350.14 186.07 m
+18.28 0 l
+o
+np
+359.28 186.07 m
+0 -1.60 l
+o
+np
+350.14 184.47 m
+18.28 0 l
+o
+np
+372.60 308.26 m
+18.28 0 l
+o
+np
+381.74 308.26 m
+0 0 l
+o
+np
+372.60 308.26 m
+18.28 0 l
+o
+np
+394.35 462.10 m
+18.28 0 l
+o
+np
+403.49 462.10 m
+0 0 l
+o
+np
+394.35 462.10 m
+18.28 0 l
+o
+np
+417.80 462.10 m
+18.28 0 l
+o
+np
+426.94 462.10 m
+0 0 l
+o
+np
+417.80 462.10 m
+18.28 0 l
+o
+np
+438.55 462.10 m
+18.29 0 l
+o
+np
+447.70 462.10 m
+0 0 l
+o
+np
+438.55 462.10 m
+18.29 0 l
+o
+np
+459.51 462.10 m
+18.28 0 l
+o
+np
+468.65 462.10 m
+0 0 l
+o
+np
+459.51 462.10 m
+18.28 0 l
+o
+0.7804 0.4863 1 srgb
+np
+63.13 51.86 m
+18.28 0 l
+o
+np
+72.27 51.86 m
+0 0 l
+o
+np
+63.13 51.86 m
+18.28 0 l
+o
+np
+84.59 51.86 m
+18.28 0 l
+o
+np
+93.73 51.86 m
+0 0 l
+o
+np
+84.59 51.86 m
+18.28 0 l
+o
+np
+107.34 51.86 m
+18.28 0 l
+o
+np
+116.48 51.86 m
+0 0 l
+o
+np
+107.34 51.86 m
+18.28 0 l
+o
+np
+128.80 51.86 m
+18.28 0 l
+o
+np
+137.94 51.86 m
+0 0 l
+o
+np
+128.80 51.86 m
+18.28 0 l
+o
+np
+151.55 51.86 m
+18.28 0 l
+o
+np
+160.69 51.86 m
+0 0 l
+o
+np
+151.55 51.86 m
+18.28 0 l
+o
+np
+174.14 51.86 m
+18.28 0 l
+o
+np
+183.28 51.86 m
+0 0 l
+o
+np
+174.14 51.86 m
+18.28 0 l
+o
+np
+195.76 51.86 m
+18.28 0 l
+o
+np
+204.90 51.86 m
+0 0 l
+o
+np
+195.76 51.86 m
+18.28 0 l
+o
+np
+216.07 51.86 m
+18.28 0 l
+o
+np
+225.21 51.86 m
+0 0 l
+o
+np
+216.07 51.86 m
+18.28 0 l
+o
+np
+239.97 51.86 m
+18.28 0 l
+o
+np
+249.11 51.86 m
+0 0 l
+o
+np
+239.97 51.86 m
+18.28 0 l
+o
+np
+263.12 51.86 m
+18.28 0 l
+o
+np
+272.26 51.86 m
+0 0 l
+o
+np
+263.12 51.86 m
+18.28 0 l
+o
+np
+284.18 79.40 m
+18.28 0 l
+o
+np
+293.32 79.40 m
+0 -4.86 l
+o
+np
+284.18 74.54 m
+18.28 0 l
+o
+np
+305.93 96.88 m
+18.28 0 l
+o
+np
+315.07 96.88 m
+0 -3.36 l
+o
+np
+305.93 93.52 m
+18.28 0 l
+o
+np
+328.39 121.27 m
+18.28 0 l
+o
+np
+337.53 121.27 m
+0 -4.71 l
+o
+np
+328.39 116.56 m
+18.28 0 l
+o
+np
+350.14 185.77 m
+18.28 0 l
+o
+np
+359.28 185.77 m
+0 -0.75 l
+o
+np
+350.14 185.02 m
+18.28 0 l
+o
+np
+372.60 308.26 m
+18.28 0 l
+o
+np
+381.74 308.26 m
+0 0 l
+o
+np
+372.60 308.26 m
+18.28 0 l
+o
+np
+394.35 462.10 m
+18.28 0 l
+o
+np
+403.49 462.10 m
+0 0 l
+o
+np
+394.35 462.10 m
+18.28 0 l
+o
+np
+417.80 462.10 m
+18.28 0 l
+o
+np
+426.94 462.10 m
+0 0 l
+o
+np
+417.80 462.10 m
+18.28 0 l
+o
+np
+438.55 462.10 m
+18.29 0 l
+o
+np
+447.70 462.10 m
+0 0 l
+o
+np
+438.55 462.10 m
+18.29 0 l
+o
+np
+459.51 462.10 m
+18.28 0 l
+o
+np
+468.65 462.10 m
+0 0 l
+o
+np
+459.51 462.10 m
+18.28 0 l
+o
+/bg { 0.9725 0.4627 0.4275 srgb } def
+72.27 51.86 2.49 c p2
+93.73 51.86 2.49 c p2
+116.48 51.86 2.49 c p2
+137.94 51.86 2.49 c p2
+160.69 51.86 2.49 c p2
+183.28 51.86 2.49 c p2
+204.90 51.86 2.49 c p2
+225.21 54.46 2.49 c p2
+249.11 64.43 2.49 c p2
+272.26 126.83 2.49 c p2
+293.32 144.85 2.49 c p2
+315.07 169.29 2.49 c p2
+337.53 185.72 2.49 c p2
+359.28 257.03 2.49 c p2
+381.74 359.54 2.49 c p2
+403.49 462.10 2.49 c p2
+426.94 462.10 2.49 c p2
+447.70 462.10 2.49 c p2
+468.65 462.10 2.49 c p2
+/bg { 0.4863 0.6824 0 srgb } def
+np
+ 72.27 55.73 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 93.73 55.73 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 116.48 55.73 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 137.94 55.73 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 160.69 55.73 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 183.28 55.73 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 204.90 55.73 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 225.21 55.73 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 249.11 67.30 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 272.26 91.33 m
+3.35 -5.80 l
+-6.70 0 l
+cp p2
+np
+ 293.32 147.42 m
+3.35 -5.80 l
+-6.70 0 l
+cp p2
+np
+ 315.07 168.25 m
+3.35 -5.80 l
+-6.71 0 l
+cp p2
+np
+ 337.53 189.34 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 359.28 260.90 m
+3.35 -5.81 l
+-6.71 0 l
+cp p2
+np
+ 381.74 363.41 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 403.49 465.97 m
+3.35 -5.81 l
+-6.71 0 l
+cp p2
+np
+ 426.94 465.97 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+np
+ 447.70 465.97 m
+3.35 -5.81 l
+-6.71 0 l
+cp p2
+np
+ 468.65 465.97 m
+3.35 -5.81 l
+-6.70 0 l
+cp p2
+/bg { 0 0.7490 0.7686 srgb } def
+np
+ 69.78 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 91.24 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 113.99 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 135.45 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 158.20 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 180.79 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 202.41 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 222.72 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 246.62 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 269.77 49.37 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 290.83 71.91 m
+4.98 0 l
+0 4.97 l
+-4.98 0 l
+cp p2
+np
+ 312.58 92.64 m
+4.97 0 l
+0 4.97 l
+-4.97 0 l
+cp p2
+np
+ 335.04 148.83 m
+4.98 0 l
+0 4.97 l
+-4.98 0 l
+cp p2
+np
+ 356.79 183.18 m
+4.97 0 l
+0 4.98 l
+-4.97 0 l
+cp p2
+np
+ 379.25 305.77 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 401.00 459.61 m
+4.97 0 l
+0 4.98 l
+-4.97 0 l
+cp p2
+np
+ 424.45 459.61 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+np
+ 445.21 459.61 m
+4.97 0 l
+0 4.98 l
+-4.97 0 l
+cp p2
+np
+ 466.16 459.61 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+0.71 setlinewidth
+[] 0 setdash
+1 setlinecap
+10.00 setmiterlimit
+np
+68.75 51.86 m
+7.04 0 l
+o
+np
+72.27 48.34 m
+0 7.04 l
+o
+np
+90.21 51.86 m
+7.04 0 l
+o
+np
+93.73 48.34 m
+0 7.04 l
+o
+np
+112.96 51.86 m
+7.04 0 l
+o
+np
+116.48 48.34 m
+0 7.04 l
+o
+np
+134.42 51.86 m
+7.04 0 l
+o
+np
+137.94 48.34 m
+0 7.04 l
+o
+np
+157.17 51.86 m
+7.04 0 l
+o
+np
+160.69 48.34 m
+0 7.04 l
+o
+np
+179.76 51.86 m
+7.04 0 l
+o
+np
+183.28 48.34 m
+0 7.04 l
+o
+np
+201.38 51.86 m
+7.04 0 l
+o
+np
+204.90 48.34 m
+0 7.04 l
+o
+np
+221.69 51.86 m
+7.04 0 l
+o
+np
+225.21 48.34 m
+0 7.04 l
+o
+np
+245.59 51.86 m
+7.04 0 l
+o
+np
+249.11 48.34 m
+0 7.04 l
+o
+np
+268.74 51.86 m
+7.04 0 l
+o
+np
+272.26 48.34 m
+0 7.04 l
+o
+np
+289.80 76.00 m
+7.04 0 l
+o
+np
+293.32 72.48 m
+0 7.04 l
+o
+np
+311.55 95.03 m
+7.03 0 l
+o
+np
+315.07 91.51 m
+0 7.03 l
+o
+np
+334.01 119.51 m
+7.04 0 l
+o
+np
+337.53 116.00 m
+0 7.03 l
+o
+np
+355.76 185.27 m
+7.03 0 l
+o
+np
+359.28 181.75 m
+0 7.04 l
+o
+np
+378.22 308.26 m
+7.04 0 l
+o
+np
+381.74 304.74 m
+0 7.04 l
+o
+np
+399.97 462.10 m
+7.03 0 l
+o
+np
+403.49 458.58 m
+0 7.04 l
+o
+np
+423.42 462.10 m
+7.04 0 l
+o
+np
+426.94 458.58 m
+0 7.04 l
+o
+np
+444.18 462.10 m
+7.03 0 l
+o
+np
+447.70 458.58 m
+0 7.04 l
+o
+np
+465.13 462.10 m
+7.04 0 l
+o
+np
+468.65 458.58 m
+0 7.04 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0.3020 0.3020 0.3020 srgb
+37.47 48.63 (0.00) 1 0 t
+37.47 151.19 (0.25) 1 0 t
+37.47 253.75 (0.50) 1 0 t
+37.47 356.31 (0.75) 1 0 t
+37.47 458.87 (1.00) 1 0 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.2000 0.2000 0.2000 srgb
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+39.66 51.86 m
+2.74 0 l
+o
+np
+39.66 154.42 m
+2.74 0 l
+o
+np
+39.66 256.98 m
+2.74 0 l
+o
+np
+39.66 359.54 m
+2.74 0 l
+o
+np
+39.66 462.10 m
+2.74 0 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.2000 0.2000 0.2000 srgb
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+72.27 28.61 m
+0 2.74 l
+o
+np
+219.13 28.61 m
+0 2.74 l
+o
+np
+366.00 28.61 m
+0 2.74 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0.3020 0.3020 0.3020 srgb
+72.27 19.95 (0.001) .5 0 t
+219.13 19.95 (0.010) .5 0 t
+366.00 19.95 (0.100) .5 0 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 11 s
+0 0 0 srgb
+270.46 7.67 (Deletion opening probability per base) .5 0 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 11 s
+0 0 0 srgb
+15.57 256.98 (Edits per bit) .5 90 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 1 1 1 srgb } def
+54.13 370.00 250.22 89.84 r p2
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 11 s
+0 0 0 srgb
+58.38 447.69 (Synchronization code) 0 0 t
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0.9490 0.9490 0.9490 srgb } def
+1 1 1 srgb
+1.07 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+58.38 426.09 17.28 17.28 r p3
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.9725 0.4627 0.4275 srgb
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+60.11 434.73 m
+13.82 0 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0.9725 0.4627 0.4275 srgb } def
+67.02 434.73 2.49 c p2
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0.9490 0.9490 0.9490 srgb } def
+1 1 1 srgb
+1.07 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+58.38 408.81 17.28 17.28 r p3
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.4863 0.6824 0 srgb
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+60.11 417.45 m
+13.82 0 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0.4863 0.6824 0 srgb } def
+np
+ 67.02 421.32 m
+3.35 -5.80 l
+-6.70 0 l
+cp p2
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0.9490 0.9490 0.9490 srgb } def
+1 1 1 srgb
+1.07 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+58.38 391.53 17.28 17.28 r p3
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0 0.7490 0.7686 srgb
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+60.11 400.17 m
+13.82 0 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0 0.7490 0.7686 srgb } def
+np
+ 64.53 397.68 m
+4.98 0 l
+0 4.98 l
+-4.98 0 l
+cp p2
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/bg { 0.9490 0.9490 0.9490 srgb } def
+1 1 1 srgb
+1.07 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+58.38 374.25 17.28 17.28 r p3
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.7804 0.4863 1 srgb
+1.07 setlinewidth
+[] 0 setdash
+0 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+60.11 382.89 m
+13.82 0 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.7804 0.4863 1 srgb
+0.71 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+63.50 382.89 m
+7.04 0 l
+o
+np
+67.02 379.37 m
+0 7.04 l
+o
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0 0 0 srgb
+77.82 431.50 (64-bit mar) 0 ta
+0.135 (k) tb
+-0.180 (ers) tb
+-0.135 (, no w) tb
+-0.135 (ater) tb
+0.225 (mar) tb
+0.135 (k bits \(r) tb
+-0.090 (adix signature only\)) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0 0 0 srgb
+77.82 414.22 (64-bit mar) 0 ta
+0.135 (k) tb
+-0.180 (ers) tb
+-0.135 (, 1 w) tb
+-0.135 (ater) tb
+0.225 (mar) tb
+0.135 (k bit/16 signal bits) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0 0 0 srgb
+77.82 396.94 (64-bit mar) 0 ta
+0.135 (k) tb
+-0.180 (ers) tb
+-0.135 (, 1 w) tb
+-0.135 (ater) tb
+0.225 (mar) tb
+0.135 (k bit/signal bit) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 9 s
+0 0 0 srgb
+77.82 379.66 (128-bit mar) 0 ta
+0.135 (k) tb
+-0.180 (ers) tb
+-0.135 (, 1 w) tb
+-0.135 (ater) tb
+0.225 (mar) tb
+0.135 (k bit/signal bit) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+/Font1 findfont 13 s
+0 0 0 srgb
+142.58 489.19 (Eff) 0 ta
+-0.390 (ect on perf) tb
+-0.390 (or) tb
+0.325 (mance of w) tb
+-0.195 (ater) tb
+0.325 (mar) tb
+0.195 (k scheme) tb gr
+0.00 0.00 504.00 504.00 cl
+0.00 0.00 504.00 504.00 cl
+ep
+%%Trailer
+%%Pages: 1
+%%EOF
