@@ -12,7 +12,7 @@ I have built using Apple LLVM version 7.3.0 (clang-703.0.31).
 You will also need Boost: http://www.boost.org/
 
 Description of method is in doc/ directory:
-
+                     
     cd doc
     make
     open trans.ps
